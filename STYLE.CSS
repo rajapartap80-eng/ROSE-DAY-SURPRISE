@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe6e6;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.rose-center {
+    font-size: 100px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.rose-center:hover {
+    transform: scale(1.2);
+}
+
+.bouquets {
+    font-size: 50px;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* Simple animation for flower blast */
+@keyframes blast {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(10); opacity: 0; }
+}
+
+.blast-animation {
+    animation: blast 1s forwards;
+}

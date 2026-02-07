@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Day Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="scene1">
+    <div class="bouquets side-left">🌹🌹🌹</div>
+    <div class="rose-center" id="mainRose">🌹</div>
+    <div class="bouquets side-right">🌹🌹🌹</div>
+</div>
+
+<div class="container hidden" id="scene2">
+    <h1 id="mainText">HAPPY ROSE DAY DISHA</h1>
+    <p>Are you accepting the rose from Rahul Mehra?</p>
+    <div class="buttons">
+        <button id="yesBtn" onclick="acceptRose()">YES</button>
+        <button id="noBtn" onclick="rejectRose()">NO</button>
+    </div>
+</div>
+
+<div class="container hidden" id="scene3">
+    <h1 id="finalMessage">BE WITH YOU EVERYTIME</h1>
+    <p>From: Rahul Mehra</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
